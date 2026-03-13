@@ -1,13 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
 import { FaBullseye, FaDumbbell, FaStar, FaRocket } from 'react-icons/fa';
 
 const TeenageAcademyPage = () => {
-  const [ref, inView] = useInView({
-    triggerOnce: true,
-    threshold: 0.1
-  });
 
   const academyPrograms = [
     {

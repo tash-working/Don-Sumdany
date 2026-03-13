@@ -1,13 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
 import { FaBullseye, FaTrophy, FaSync, FaChartLine } from 'react-icons/fa';
 
 const TrainingPage = () => {
-  const [ref, inView] = useInView({
-    triggerOnce: true,
-    threshold: 0.1
-  });
 
   const trainingPrograms = [
     {

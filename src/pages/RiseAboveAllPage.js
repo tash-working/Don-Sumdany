@@ -1,6 +1,5 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
 import { 
   FaRocket, 
   FaDumbbell, 
@@ -11,10 +10,6 @@ import {
 } from 'react-icons/fa';
 
 const RiseAboveAllPage = () => {
-  const [ref, inView] = useInView({
-    triggerOnce: true,
-    threshold: 0.1
-  });
 
   const programFeatures = [
     {

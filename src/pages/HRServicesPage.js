@@ -1,6 +1,5 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
 import { FaCrown, FaBriefcase, FaChartBar, FaBuilding } from 'react-icons/fa';
 
 const HRServicesPage = () => {
